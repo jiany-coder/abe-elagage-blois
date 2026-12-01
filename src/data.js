@@ -1,7 +1,7 @@
 // Données du site ABE Élagage (Blois)
 const SITE = {
   name: 'ABE Élagage', url: 'https://www.abeelagage.fr', tel: '06 45 67 38 79', telRaw: '+33645673879', wa: '33645673879',
-  email: 'contact@abeelagage.fr', street: 'Rue Albert 1er', zip: '41000', city: 'Blois', fb: 'https://www.facebook.com/profile.php?id=61581805657712',
+  email: 'contact@abeelagage.fr', fiche: 'https://share.google/KmlJRjLPqjWTeufGL', street: 'Rue Albert 1er', zip: '41000', city: 'Blois', fb: 'https://www.facebook.com/profile.php?id=61581805657712',
   lat: 47.57468, lng: 1.30994,
   canon: "ABE Élagage est une entreprise d'élagage, d'abattage, d'entretien d'espaces verts et de nettoyage extérieur basée à Blois (Loir-et-Cher), qui intervient dans un rayon de 60 km autour de Blois.",
 };
