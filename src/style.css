@@ -111,3 +111,23 @@ body{padding-bottom:72px}
 
 @media(max-width:900px){.dd>a{display:flex!important;justify-content:space-between;align-items:center}.dd>a::after{display:inline-block!important}.dd.o>a::after{transform:rotate(180deg)}.dd.o .mm,.dd.o .mm.cols{display:block!important;position:static;box-shadow:none;border:0;columns:1;min-width:0;padding:4px 0 10px 14px;background:transparent}}
 @media(min-width:901px) and (max-width:1100px){nav.mn{gap:16px}nav.mn>a,.dd>a{font-size:.88rem}.brand small{display:none}.btn{padding:12px 18px}}
+/* + orange, moins sombre */
+:root{--iv:#FFF3E8}
+.top{background:var(--or);color:#fff}.top .st{color:#fff}.top .tpr a{color:#fff}
+.hero{background:var(--or)}
+.hero::before{background:linear-gradient(90deg,rgba(41,43,40,.80) 0%,rgba(41,43,40,.55) 48%,rgba(226,101,22,.18) 100%)}
+.hero h1 em{color:#FFB37A}.hero .pts li::before{background:#fff}.hero .btn.or{background:var(--or);box-shadow:0 8px 24px rgba(226,101,22,.45)}
+.mq{background:var(--ink);color:#fff}.mq span::after{color:var(--or);opacity:1}
+.sec.dk{background:var(--or);color:#fff}.sec.dk .lead{color:#fff3e8}.sec.dk .kick{color:#fff;opacity:.85}
+.proc div{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35)}.proc b{color:#fff}.proc p{color:#fff3e8}
+.zl h4{color:#fff;opacity:.9}.zl a{color:#fff3e8}.zl a:hover{color:var(--ink)}
+.sec.dk .btn.or{background:var(--ink);color:#fff}.sec.dk .btn.or:hover{background:var(--ink2)}
+.sec.dk .btn.ln{border-color:#fff;color:#fff}
+.cta-band{background:var(--ink)}.cta-band .btn.or{background:var(--or)}.cta-band .btn.or:hover{background:var(--or2)}
+.why div{background:#fff;border:1px solid #f1d9c4}.why div{border-top:4px solid var(--or)}
+.card:hover{border-color:var(--or)}.card.all{background:var(--or)}.card.all p,.card.all .go{color:#fff}
+.rev .sc b{color:var(--or)}.rv blockquote{border-top:4px solid var(--or)}
+.ans{background:#FFF3E8}table.t th{background:#FFF3E8}
+.hd{border-bottom:3px solid var(--or)}
+footer{background:var(--ink)}footer .big{color:var(--or)}
+.hero .kick{color:#fff}.hero .btn.or{background:#fff;color:var(--or);box-shadow:none}.hero .btn.or:hover{background:var(--ink);color:#fff}
