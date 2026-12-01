@@ -8,7 +8,7 @@ const abs = p => SITE.url + p;
 const cBy = Object.fromEntries(C.map(c => [c[0], c]));
 const sBy = Object.fromEntries(S.map(s => [s.slug, s]));
 const PAGES = {
-  elagage: ['blois', 'vineuil', 'saint-gervais-la-foret', 'chambord', 'cheverny', 'cour-cheverny', 'contres', 'onzain', 'mer', 'bracieux', 'amboise', 'vendome', 'romorantin-lanthenay', 'beaugency'],
+  elagage: ['blois', 'vineuil', 'saint-gervais-la-foret', 'chambord', 'cheverny', 'cour-cheverny', 'contres', 'onzain', 'mer', 'bracieux', 'amboise', 'vendome', 'romorantin-lanthenay', 'beaugency', 'orleans', 'chateaudun', 'meung-sur-loire', 'chateau-renault', 'montrichard-val-de-cher', 'saint-aignan', 'selles-sur-cher', 'saint-laurent-nouan', 'chaumont-sur-loire', 'nazelles-negron', 'herbault', 'marchenoir', 'clery-saint-andre', 'la-chaussee-saint-victor', 'villebarou', 'saint-sulpice-de-pommeray', 'fosse', 'chailles', 'saint-denis-sur-loire', 'menars', 'muides-sur-loire', 'saint-dye-sur-loire', 'cellettes', 'fougeres-sur-bievre', 'neung-sur-beuvron', 'pontlevoy', 'thenay', 'noyers-sur-cher', 'chenonceaux', 'francueil', 'blere', 'limeray', 'auzouer-en-touraine', 'ouzouer-le-marche'],
   'abattage-arbres': ['blois', 'vineuil', 'chambord', 'cheverny', 'contres', 'amboise', 'vendome', 'romorantin-lanthenay'],
   'traitement-toiture': ['blois', 'vineuil', 'chambord', 'cheverny', 'contres', 'amboise'],
 };
@@ -128,7 +128,7 @@ write('/', layout({ p: '/', title: 'Élagueur à Blois (41) : élagage, abattage
 const nearby = (c, n = 8) => C.filter(x => x[0] !== c[0] && (x[2] === c[2])).concat(C.filter(x => x[0] !== c[0] && x[2] !== c[2] && x[3] <= c[3])).slice(0, n);
 S.forEach((s, i) => {
   const p = '/' + s.slug + '/', related = S.filter(x => x.slug !== s.slug).slice(0, 4);
-  const localLinks = ['elagage', 'abattage-arbres', 'traitement-toiture'].includes(s.slug) ? C.filter(c => PAGES[s.slug] && PAGES[s.slug].includes(c[0])).map(c => `<a href="/${s.slug}-${c[0]}/">${esc(s.n)} à ${esc(c[1])}</a>`).join('') : '';
+  const localLinks = ['elagage', 'abattage-arbres', 'traitement-toiture'].includes(s.slug) ? (PAGES[s.slug] || []).map(k => C.find(c => c[0] === k)).filter(Boolean).map(c => `<a href="/${s.slug}-${c[0]}/">${esc(s.n)} à ${esc(c[1])}</a>`).join('') : '';
   const body = `<section class="sec"><div class="wrap side"><div class="prose"><div class="ans"><b>Réponse rapide.</b> ${esc(s.ans)}</div><h2>Ce que comprend le service</h2><ul>${s.what.map(w => `<li>${esc(w)}</li>`).join('')}</ul><h2>Notre méthode</h2><p>${esc(s.how)}</p>
 <table class="t"><tr><th>Zone d'intervention</th><td>Blois et 60 km autour</td></tr><tr><th>Devis</th><td>Gratuit, après visite ou photos</td></tr><tr><th>Délai</th><td>Intervention sous 48 h dans la plupart des cas</td></tr><tr><th>Publics</th><td>Particuliers, copropriétés, entreprises, collectivités</td></tr></table>
 ${svcPair(s.slug)}
